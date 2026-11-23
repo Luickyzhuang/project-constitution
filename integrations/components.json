@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-23",
+  "scope": "public_governance_package_not_a_runtime_inventory",
+  "mechanism": {"name": "project-constitution", "version": "0.2.7"},
+  "roadmap": {
+    "step1": "governance_rules_updated_pending_project_trial",
+    "step2": "web_and_independent_scheduler_planned",
+    "step3": "doingpm_relationship_pending_refinement"
+  },
+  "taskboard": {
+    "bundled": false,
+    "upstream": "https://github.com/chuspeeism/dashi-taskboard.git",
+    "historicalReference": {"observedOn": "2026-10-23", "tag": "v1.1.27", "currentLatestVerified": false},
+    "automaticExecutorsBundled": [],
+    "targetInterface": "web",
+    "targetScheduler": "independent_local_service_not_in_this_package",
+    "embeddedSidebars": "outside_core_roadmap",
+    "runtimeValidation": "required_in_each_target_environment"
+  },
+  "deepseekHarness": {
+    "repository": "https://github.com/deepseek-ai/deepseek-harness.git",
+    "skillDirectory": "~/.dsh/skills",
+    "skillEntrypointProvided": true,
+    "modelExecutionValidatedInThisRelease": false
+  },
+  "doingpm": {"mode": "optional_team_sharing", "requiresExistingProjectAndUserAuthorization": true, "continuesWithinApprovedScope": true, "blocksLocalDevelopment": false, "bundled": false, "cliUpgradeRequested": false},
+  "executionInterface": {"name": "统一 Agent 执行接口", "status": "draft", "mcpServerImplemented": false}
+}

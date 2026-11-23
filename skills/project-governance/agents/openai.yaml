@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目宪法"
+  short_description: "为多 Agent 项目梳理需求范围、回顾架构偏移、初始化治理并收口恢复状态"
+  default_prompt: "使用 $project-governance 按当前请求完成治理初始化、需求方案梳理、架构回顾、会话收口或健康检查。"
+policy:
+  allow_implicit_invocation: true
