@@ -1,6 +1,6 @@
 ---
 name: project-governance
-description: 初始化或迁移项目宪法，梳理需求、方案、范围与文档，回顾架构偏移，收口有效增量或检查项目可恢复性。适用于 Codex、Claude Code、ZCode、DeepSeek Harness；普通功能开发不触发整套治理流程。
+description: 初始化或迁移项目宪法，梳理需求、方案、范围与文档，处理项目关联、拆分与合并，回顾架构偏移，收口有效增量或检查项目可恢复性。适用于 Codex、Claude Code、ZCode、DeepSeek Harness；普通功能开发不触发整套治理流程。
 ---
 
 # 项目宪法
@@ -31,6 +31,7 @@ description: 初始化或迁移项目宪法，梳理需求、方案、范围与�
 |---|---|---|
 | 初始化 / 迁移 | [初始化](references/initialize.md) | 新建基线或增量升级，保留项目专属规则 |
 | 梳理 | [需求、方案、范围与文档](references/project-cycle.md) | 咨询给建议；修改限于授权内容 |
+| 联合协作 / 项目独立、拆分或合并 | [项目关联与边界调整](references/project-boundaries.md) | 先明确归属；关联不等于合并或扩大授权 |
 | 收口 | [会话收口](references/close-session.md) | 核对并补漏，不开始新开发 |
 | 检查 | [治理健康检查](references/health-check.md) | 默认只读，不顺手修复 |
 | 架构回顾 | [架构回顾与偏移检查](references/architecture-review.md) | 按影响裁剪，不随普通小改全量运行 |
@@ -51,4 +52,4 @@ DoingPM 默认不启用、不调用或登记会话。对应项目已建立、准
 
 ## 版本与迁移
 
-本技能来自 project-constitution 0.2.7。新项目记录实际采用版本；升级增量比对，保留专属规则与事实。已有完整根目录布局可保留，不为模板一致搬迁。工具/运行时升级不属于治理初始化；开发中的未发布改动不冒充正式版。
+本技能来自 project-constitution 0.2.8。新项目记录实际采用版本；升级增量比对，保留专属规则与事实。已有完整根目录布局可保留，不为模板一致搬迁。工具/运行时升级不属于治理初始化；开发中的未发布改动不冒充正式版。
